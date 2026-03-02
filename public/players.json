@@ -1,0 +1,122 @@
+[
+  {
+    "player_image": "https://i.ibb.co.com/svHVzDQ8/kohli.webp",
+    "player_name": "Virat Kohli",
+    "player_country": "India",
+    "player_role": "Batsman",
+    "player_rating": 9.8,
+    "player_bating_style": "Right-hand bat",
+    "player_bowling_style": "Right-arm medium",
+    "player_price": "$2,000,000"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/ZpD7795b/root.png",
+    "player_name": "Joe Root",
+    "player_country": "England",
+    "player_role": "Batsman",
+    "player_rating": 9.5,
+    "player_bating_style": "Right-hand bat",
+    "player_bowling_style": "Right-arm off break",
+    "player_price": "$1,800,000"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/DDwtSfmH/Babar.png",
+    "player_name": "Babar Azam",
+    "player_country": "Pakistan",
+    "player_role": "Batsman",
+    "player_rating": 9.6,
+    "player_bating_style": "Right-hand bat",
+    "player_bowling_style": "Right-arm off break",
+    "player_price": "$1,900,000"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/nq6cKhbd/kane-williamson.png",
+    "player_name": "Kane Williamson",
+    "player_country": "New Zealand",
+    "player_role": "Batsman",
+    "player_rating": 9.4,
+    "player_bating_style": "Right-hand bat",
+    "player_bowling_style": "Right-arm off break",
+    "player_price": "$1,700,000"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/ycZ6d6Ws/stokes.png",
+    "player_name": "Ben Stokes",
+    "player_country": "England",
+    "player_role": "All-rounder",
+    "player_rating": 9.7,
+    "player_bating_style": "Left-hand bat",
+    "player_bowling_style": "Right-arm fast-medium",
+    "player_price": "$2,200,000"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/5xh8Dyg0/smith.webp",
+    "player_name": "Steve Smith",
+    "player_country": "Australia",
+    "player_role": "Batsman",
+    "player_rating": 9.3,
+    "player_bating_style": "Right-hand bat",
+    "player_bowling_style": "Right-arm leg break",
+    "player_price": "$1,850,000"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/XZGW5shP/warner.webp",
+    "player_name": "David Warner",
+    "player_country": "Australia",
+    "player_role": "Batsman",
+    "player_rating": 9.1,
+    "player_bating_style": "Left-hand bat",
+    "player_bowling_style": "Right-arm leg break",
+    "player_price": "$1,600,000"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/8nxXy8WR/bumrah.avif",
+    "player_name": "Jasprit Bumrah",
+    "player_country": "India",
+    "player_role": "Bowler",
+    "player_rating": 9.9,
+    "player_bating_style": "Right-hand bat",
+    "player_bowling_style": "Right-arm fast",
+    "player_price": "$2,300,000"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/qYHxPHKS/trent-boult.avif",
+    "player_name": "Trent Boult",
+    "player_country": "New Zealand",
+    "player_role": "Bowler",
+    "player_rating": 9.2,
+    "player_bating_style": "Right-hand bat",
+    "player_bowling_style": "Left-arm fast-medium",
+    "player_price": "$1,500,000"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/mV8fzNdZ/sakib.png",
+    "player_name": "Shakib Al Hasan",
+    "player_country": "Bangladesh",
+    "player_role": "All-rounder",
+    "player_rating": 9.4,
+    "player_bating_style": "Left-hand bat",
+    "player_bowling_style": "Left-arm orthodox",
+    "player_price": "$1,750,000"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/G4CnT0T9/kock.jpg",
+    "player_name": "Quinton de Kock",
+    "player_country": "South Africa",
+    "player_role": "Wicketkeeper-Batsman",
+    "player_rating": 9.0,
+    "player_bating_style": "Left-hand bat",
+    "player_bowling_style": "Right-arm medium",
+    "player_price": "$1,650,000"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/84KpwS4t/rabada.avif",
+    "player_name": "Kagiso Rabada",
+    "player_country": "South Africa",
+    "player_role": "Bowler",
+    "player_rating": 9.3,
+    "player_bating_style": "Left-hand bat",
+    "player_bowling_style": "Right-arm fast",
+    "player_price": "$1,900,000"
+  }
+]
